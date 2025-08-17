@@ -1,0 +1,2 @@
+a = "PYTHON A MELHOR LINGUAGEM DE PROGRAMAÇÃO"
+print(a.lower())
